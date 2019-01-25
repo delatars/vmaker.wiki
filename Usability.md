@@ -67,7 +67,7 @@ $ vmaker --check-keyword vbox_stop
 The output will be:
 ```bash
 2019-01-25 19:46:18 [wx4k6] [Core]  [DEBUG]  -> Check for keyword:
-2019-01-25 19:46:18 [wx4k6] [Core]  [DEBUG]     <module 'vmaker.keywords.vbox_stop' from '/home/amorokov/git/vmaker/vmaker/keywords/vbox_stop.pyc'>
+2019-01-25 19:46:18 [wx4k6] [Core]  [DEBUG]     <module 'vmaker.keywords.vbox_stop' from '/home/user/git/vmaker/vmaker/keywords/vbox_stop.pyc'>
 2019-01-25 19:46:18 [wx4k6] [Core]  [DEBUG]  -> Check for a class <Keyword>:
 2019-01-25 19:46:18 [wx4k6] [Core]  [DEBUG]     vmaker.keywords.vbox_stop.Keyword
 2019-01-25 19:46:18 [wx4k6] [Core]  [DEBUG]  -> Check for entrypoint <main>:
