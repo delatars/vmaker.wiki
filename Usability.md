@@ -1,4 +1,3 @@
-## Usability.
 The utility is designed to automate the work on VirtualBox virtual machines by performing a sequence of actions specified by the user.
 
 When first started, "vmaker" creates the working directory .vmaker in the user's home directory ("~"), the directory contains the service files "vmaker" and the main configuration file "vmaker.ini".
